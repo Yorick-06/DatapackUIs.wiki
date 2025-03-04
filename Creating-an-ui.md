@@ -1,5 +1,6 @@
+They are specified in a datapack at ```data/<namespace>/ui/```
 # Required fields for all UIs
-They are specified in a datapack at ```data/<namespace>/ui/``` and the only required fields are ```type``` and ```title```. ```type``` is one of the following:
+ and the only required fields are ```type``` and ```title```. ```type``` is one of the following:
 - ```chest```
 - ```3x3```
 - ```anvil```
