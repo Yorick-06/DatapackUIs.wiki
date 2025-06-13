@@ -2,7 +2,7 @@ They are specified in a datapack at ```data/<namespace>/ui_element/```
 
 # Required fields for all elements.
 The only required fields are ```type``` and ```display```. ```type``` type is one of the following:
-- ```simle```
+- ```simple```
 - ```toggle``` 
 - ```dynamic```
 
